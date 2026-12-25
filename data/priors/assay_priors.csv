@@ -1,0 +1,9 @@
+name,lo,hi,unit,meaning,origin
+sink_culture_mM,0.05,1.0,mM lipid-equivalent,detergent sink in tissue-culture fluid / virus stock in medium,PRIOR-estimate (author choice; no source)
+sink_swab_mM,0.1,2.0,mM lipid-equivalent,detergent sink in pooled swab material,PRIOR-estimate (author choice; no source)
+sink_serum_mM,3.0,20.0,mM lipid-equivalent,detergent sink in human serum,PRIOR-estimate (author choice; chosen near the serum rows it is then fitted to - treat as circular)
+rbc_lipid_mM,0.005,0.02,mM lipid,erythrocyte lipid in a hemolysis assay,PRIOR-estimate (back-of-envelope from hematocrit; no source)
+density_triton_g_mL,1.065,1.065,g/mL,v/v to w/v conversion for Triton X-100,PRIOR-estimate (textbook value; not matched to a read passage)
+density_np40_g_mL,1.06,1.06,g/mL,v/v to w/v conversion for NP-40,PRIOR-estimate (textbook value; not matched to a read passage)
+density_tween20_g_mL,1.095,1.095,g/mL,v/v to w/v conversion for Tween 20,PRIOR-estimate (textbook value; not matched to a read passage)
+density_sds_g_mL,1.0,1.0,g/mL,SDS taken as w/v,PRIOR-estimate (assumption)

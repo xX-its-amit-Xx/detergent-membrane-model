@@ -1,0 +1,3 @@
+detergent,model_C10_median_mM,model_C10_p10_mM,model_C10_p90_mM,model_C50_median_mM,observed_onset_lo_mM,observed_onset_hi_mM,C10_over_onset_hi,C10_over_onset_lo,C50_over_onset_hi_(different_endpoint),caveat
+triton,0.2065,0.0608,0.4963,0.3281,0.0696,0.1159,1.7813,2.9688,2.8304,onset in ppm converted with the molar mass; units read from the paper's text
+sds,0.4488,0.1417,0.7923,0.7949,0.0052,0.0231,19.4079,86.1711,34.3744,observed units not verified against the paper; do not quote this ratio

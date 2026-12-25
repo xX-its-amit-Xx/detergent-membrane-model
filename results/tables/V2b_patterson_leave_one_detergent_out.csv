@@ -1,0 +1,5 @@
+detergent,observed_inactivated,prior_frac_correct,calibrated_all_welch_frac_correct,calibrated_without_this_detergent_frac_correct,trivial_baseline_says_inactivated,trivial_baseline_correct
+sds,True,1.0,1.0,1.0,True,True
+triton,True,0.87,1.0,1.0,True,True
+np40,True,0.886,1.0,1.0,True,True
+tween20,False,0.487,0.997,0.067,True,False

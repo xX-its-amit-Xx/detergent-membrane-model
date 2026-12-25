@@ -1,0 +1,10 @@
+dose_level,sds_share_with_octylphenol_nonionic,capsid_integrity,sds_monomer_mM_total_monomer,host_lysis,env_integrity
+low,100%,0.244,1.354,0.999,0.051
+low,50%,0.939,0.454,0.686,0.647
+low,25%,0.996,0.337,0.539,0.808
+mid,100%,0.244,1.354,1.0,0.0
+mid,50%,0.934,0.463,1.0,0.03
+mid,25%,0.997,0.337,1.0,0.34
+high,100%,0.244,1.354,1.0,0.0
+high,50%,0.931,0.468,1.0,0.0
+high,25%,0.997,0.336,1.0,0.0

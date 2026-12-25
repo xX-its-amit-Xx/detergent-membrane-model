@@ -1,0 +1,22 @@
+{
+ "n_points": 16,
+ "n_predicted_at_cap7": 11,
+ "n_observed_ge_5.5": 10,
+ "n_distinct_conditions": 12,
+ "n_points_with_shape_information": 5,
+ "n_free_parameters_approx": 60,
+ "n_at_cap_with_cap12": 11,
+ "spearman_pred_cap12_vs_observed": [
+  0.8231738658428431,
+  8.955560826835286e-05
+ ],
+ "n_uncensored_points": 5,
+ "kappa_params_median_width_ratio_cal_over_prior": 0.875,
+ "kappa_params_width_ratio": {
+  "a_chol": 0.83,
+  "a_sm": 0.96,
+  "T_ord": 0.92,
+  "nu_env": 0.76
+ },
+ "reading": "calibration cannot constrain the envelope/host selectivity window: most points are saturated lower bounds, the three serum rows share one model prediction, and the kappa parameters keep ~their prior width."
+}

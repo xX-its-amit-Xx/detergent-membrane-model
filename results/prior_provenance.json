@@ -1,0 +1,9 @@
+{
+ "total_ranges": 132,
+ "ranges_with_older_origin_note": 7,
+ "ranges_with_verified_paper_value_inside": 2,
+ "ranges_with_uncertain_paper_value_inside": 1,
+ "paper_values_outside": 3,
+ "claim": "2 of 132 ranges (CHAPS and SDS CMC) contain a value we read in an open paper; a third (Triton X-100 CMC) contains one only under an uncertain passage assignment; 3 other paper values lie outside the assumed ranges (Triton X-100 0.16 mM, Tween 20 (PS20) 0.03 mM, Tween 80 (PS80) 0.022 mM). The remaining ranges are assumptions; 7 carry an older, not re-verified origin note.",
+ "checks_in_sourced_checks_csv": 8
+}
