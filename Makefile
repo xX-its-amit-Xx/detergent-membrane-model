@@ -8,6 +8,6 @@ analyze:     ; python scripts/analyze.py
 robustness:  ; python scripts/run_headline_robustness.py
 provenance:  ; python scripts/prior_provenance.py
 grid:        ; python scripts/build_explorer_grid.py
-figures:     ; python scripts/make_figures.py
+figures:     ; python scripts/make_figures.py; python scripts/make_dashboard_figures.py
 dashboard:   ; python dashboard/build.py
 cookbook:    ; for f in cookbook/0*.py; do python $$f || exit 1; done
