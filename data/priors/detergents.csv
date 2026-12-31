@@ -1,0 +1,11 @@
+id,name,cls,ionic,mw,griffin_head_mass,hlb_lit,cloud_point_C,cmc_mM_lo,cmc_mM_hi,salt_B_lo,salt_B_hi,cT_lo,cT_hi,rsat_lo,rsat_hi,rsol_lo,rsol_hi,nagg_lo,nagg_hi,rho_lo,rho_hi,cdn_mM_lo,cdn_mM_hi,origin,steric_lo,steric_hi
+triton,Triton X-100,nonionic,0,647,418.0,13.5,65.0,0.2,0.9,0.0,0.03,-0.012,-0.003,0.4,0.9,1.8,3.0,100,155,0.8,1.2,200.0,2000,"PRIOR-estimate; CMC range contains FULL-read 0.30 mM (assay buffer, Nanomaterials 2023)",1.0,1.0
+np40,NP-40 (Igepal CA-630 type),nonionic,0,603,396.0,13.1,50.0,0.05,0.3,0.0,0.03,-0.012,-0.003,0.4,0.9,1.8,3.0,100,150,0.8,1.2,200.0,2000,PRIOR-estimate,1.0,1.0
+tween20,Tween 20,nonionic,0,1228,,16.7,76.0,0.04,0.08,0.0,0.03,-0.01,0.0,0.6,1.6,2.0,4.0,50,80,0.3,0.8,200.0,2000,PRIOR-estimate,1.0,8.0
+tween80,Tween 80,nonionic,0,1310,,15.0,76.0,0.01,0.015,0.0,0.03,-0.01,0.0,0.6,1.6,2.0,4.0,55,80,0.3,0.8,200.0,2000,PRIOR-estimate,1.0,8.0
+chaps,CHAPS,zwitterionic,0,615,,,,4.0,10.0,0.0,0.05,-0.005,0.005,0.15,0.6,0.8,2.0,4,14,0.2,0.7,30.0,200,PRIOR-estimate,1.0,1.0
+doc,Sodium deoxycholate,anionic bile salt,1,415,,,,2.0,6.0,0.3,0.6,0.0,0.01,0.1,0.35,0.5,1.2,4,12,0.1,0.6,8.0,40,"PRIOR-estimate; CMC range contains FULL-read 5.28 mM (water 25C, Farkas 2025)",1.0,1.0
+sds,SDS,anionic,1,288,,40.0,,7.0,9.0,0.5,0.7,0.0,0.01,0.15,0.35,1.2,2.0,60,100,0.0,0.2,0.5,3,PRIOR-estimate,1.0,1.0
+sarkosyl,Sodium lauroyl sarcosinate,anionic,1,293,,,,12.0,15.0,0.4,0.6,0.0,0.01,0.2,0.6,1.0,2.5,2,15,0.0,0.3,3.0,15,PRIOR-estimate,1.0,1.0
+og,n-Octyl-beta-D-glucoside,nonionic glycoside,0,292,163.0,,,18.0,25.0,0.0,0.05,-0.005,0.005,1.2,1.8,2.5,3.5,27,100,0.1,0.4,100.0,600,"PRIOR-estimate; CMC range contains ABSTRACT-read 23.5 mM (PBS 28C, Opatowski 1997)",1.0,1.0
+digitonin,Digitonin,nonionic steroidal glycoside,0,1229,,,,0.4,0.7,0.0,0.02,-0.005,0.005,0.2,0.6,0.8,2.0,50,70,-1.2,-0.3,100.0,1000,PRIOR-estimate,1.0,1.0

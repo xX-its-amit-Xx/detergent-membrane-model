@@ -1,0 +1,69 @@
+case,family,S1,ST
+best mixture (prior MC),C_denature,0.0,0.0
+best mixture (prior MC),L_host_mM,0.2,0.745
+best mixture (prior MC),Rsat,0.009,0.008
+best mixture (prior MC),Rsol,-0.011,0.018
+best mixture (prior MC),T_ord,-0.001,0.307
+best mixture (prior MC),T_width,-0.034,0.092
+best mixture (prior MC),a_chol,0.024,0.136
+best mixture (prior MC),a_sm,-0.011,0.046
+best mixture (prior MC),beta,0.0,0.015
+best mixture (prior MC),beta_salt_half_M,0.0,0.0
+best mixture (prior MC),cT,0.0,0.0
+best mixture (prior MC),cmc,0.001,0.001
+best mixture (prior MC),gamma,0.007,0.266
+best mixture (prior MC),hill_cap,0.0,0.0
+best mixture (prior MC),nagg,0.0,0.0
+best mixture (prior MC),nu_env,0.144,0.234
+best mixture (prior MC),phi_cap,0.0,0.0
+best mixture (prior MC),rho,-0.003,0.029
+best mixture (prior MC),s50,0.036,0.177
+best mixture (prior MC),s_min,0.014,0.015
+best mixture (prior MC),salt_B,0.0,0.0
+best mixture (prior MC),steric,-0.024,0.077
+best mixture (prior MC),tau,-0.007,0.009
+best single,C_denature,0.0,0.0
+best single,L_host_mM,0.105,0.702
+best single,Rsat,0.003,0.011
+best single,Rsol,0.006,0.031
+best single,T_ord,0.029,0.437
+best single,T_width,0.013,0.105
+best single,a_chol,-0.001,0.172
+best single,a_sm,-0.031,0.06
+best single,beta_salt_half_M,0.0,0.0
+best single,cT,0.0,0.0
+best single,cmc,-0.001,0.002
+best single,gamma,0.007,0.236
+best single,hill_cap,0.0,0.0
+best single,nagg,0.0,0.0
+best single,nu_env,0.058,0.264
+best single,phi_cap,0.0,0.0
+best single,rho,0.024,0.069
+best single,s50,0.029,0.199
+best single,s_min,0.02,0.021
+best single,salt_B,-0.0,0.0
+best single,steric,0.0,0.0
+best single,tau,0.005,0.009
+best worst-case margin,C_denature,-0.001,0.0
+best worst-case margin,L_host_mM,0.049,0.371
+best worst-case margin,Rsat,0.025,0.071
+best worst-case margin,Rsol,0.0,0.004
+best worst-case margin,T_ord,0.007,0.109
+best worst-case margin,T_width,0.008,0.021
+best worst-case margin,a_chol,-0.001,0.035
+best worst-case margin,a_sm,0.002,0.012
+best worst-case margin,beta,-0.009,0.037
+best worst-case margin,beta_salt_half_M,0.001,0.005
+best worst-case margin,cT,0.0,0.0
+best worst-case margin,cmc,0.033,0.2
+best worst-case margin,gamma,0.01,0.006
+best worst-case margin,hill_cap,0.0,0.0
+best worst-case margin,nagg,0.0,0.0
+best worst-case margin,nu_env,0.231,0.444
+best worst-case margin,phi_cap,-0.0,0.0
+best worst-case margin,rho,-0.012,0.069
+best worst-case margin,s50,0.043,0.579
+best worst-case margin,s_min,-0.001,0.004
+best worst-case margin,salt_B,0.022,0.107
+best worst-case margin,steric,0.0,0.0
+best worst-case margin,tau,0.008,0.029

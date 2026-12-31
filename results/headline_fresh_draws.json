@@ -1,0 +1,157 @@
+{
+ "_warning": "Model-level summary only: fractions of simulated parameter draws under author-estimated prior ranges, NOT a formulation or recipe, NOT probabilities that a lab mixture works. Candidate compositions and totals are deliberately not written here. best_* is the maximum over several candidates on the same draws (still selected on); median_candidate_* shows a typical candidate.",
+ "influenza_25C|prior": {
+  "best_candidate_class": "3-component: glycoside + octylphenol nonionic + zwitterionic",
+  "best_fresh_p_relaxed": 0.14,
+  "best_fresh_p_strict": 0.013333333333333334,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.12,
+  "n_candidates_reevaluated": 11,
+  "median_candidate_fresh_p_relaxed": 0.11333333333333333,
+  "fresh_lysis_mean": 0.7934385748729638,
+  "fresh_keep_mean": 0.45861017511265534
+ },
+ "influenza_25C|calibrated": {
+  "best_candidate_class": "single: octylphenol nonionic",
+  "best_fresh_p_relaxed": 0.11764705882352941,
+  "best_fresh_p_strict": 0.004901960784313725,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.11764705882352941,
+  "n_candidates_reevaluated": 12,
+  "median_candidate_fresh_p_relaxed": 0.056372549019607844,
+  "fresh_lysis_mean": 0.6870363123078113,
+  "fresh_keep_mean": 0.5959918868026988
+ },
+ "influenza_4C|prior": {
+  "best_candidate_class": "2-component: octylphenol nonionic + polysorbate nonionic",
+  "best_fresh_p_relaxed": 0.12,
+  "best_fresh_p_strict": 0.043333333333333335,
+  "best_single_class": "single: glycoside",
+  "best_single_fresh_p_relaxed": 0.1,
+  "n_candidates_reevaluated": 11,
+  "median_candidate_fresh_p_relaxed": 0.09333333333333334,
+  "fresh_lysis_mean": 0.6904849962472664,
+  "fresh_keep_mean": 0.5333276995829596
+ },
+ "influenza_4C|calibrated": {
+  "best_candidate_class": "3-component: octylphenol nonionic + polysorbate nonionic",
+  "best_fresh_p_relaxed": 0.10294117647058823,
+  "best_fresh_p_strict": 0.0196078431372549,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.09313725490196079,
+  "n_candidates_reevaluated": 12,
+  "median_candidate_fresh_p_relaxed": 0.08333333333333333,
+  "fresh_lysis_mean": 0.6437601136935904,
+  "fresh_keep_mean": 0.5820334785925556
+ },
+ "influenza_37C|prior": {
+  "best_candidate_class": "3-component: octylphenol nonionic + polysorbate nonionic",
+  "best_fresh_p_relaxed": 0.13666666666666666,
+  "best_fresh_p_strict": 0.013333333333333334,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.12,
+  "n_candidates_reevaluated": 12,
+  "median_candidate_fresh_p_relaxed": 0.11833333333333333,
+  "fresh_lysis_mean": 0.7472048256809358,
+  "fresh_keep_mean": 0.5348852014260614
+ },
+ "influenza_37C|calibrated": {
+  "best_candidate_class": "3-component: anionic + octylphenol nonionic + polysorbate nonionic",
+  "best_fresh_p_relaxed": 0.06372549019607843,
+  "best_fresh_p_strict": 0.0,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.058823529411764705,
+  "n_candidates_reevaluated": 12,
+  "median_candidate_fresh_p_relaxed": 0.044117647058823525,
+  "fresh_lysis_mean": 0.6509426062722218,
+  "fresh_keep_mean": 0.5552170594615061
+ },
+ "hiv_vs_wholecell_25C|prior": {
+  "best_candidate_class": "single: octylphenol nonionic",
+  "best_fresh_p_relaxed": 0.43666666666666665,
+  "best_fresh_p_strict": 0.17666666666666667,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.43666666666666665,
+  "n_candidates_reevaluated": 11,
+  "median_candidate_fresh_p_relaxed": 0.4166666666666667,
+  "fresh_lysis_mean": 0.8319971869655075,
+  "fresh_keep_mean": 0.7063507122839897
+ },
+ "hiv_vs_wholecell_25C|calibrated": {
+  "best_candidate_class": "single: octylphenol nonionic",
+  "best_fresh_p_relaxed": 0.4019607843137255,
+  "best_fresh_p_strict": 0.09313725490196079,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.4019607843137255,
+  "n_candidates_reevaluated": 12,
+  "median_candidate_fresh_p_relaxed": 0.25,
+  "fresh_lysis_mean": 0.8311624239874242,
+  "fresh_keep_mean": 0.674687086075096
+ },
+ "no_enrichment_25C|prior": {
+  "best_candidate_class": "single: glycoside",
+  "best_fresh_p_relaxed": 0.09666666666666666,
+  "best_fresh_p_strict": 0.016666666666666666,
+  "best_single_class": "single: glycoside",
+  "best_single_fresh_p_relaxed": 0.09666666666666666,
+  "n_candidates_reevaluated": 12,
+  "median_candidate_fresh_p_relaxed": 0.05,
+  "fresh_lysis_mean": 0.8782304488797079,
+  "fresh_keep_mean": 0.2839166138459489
+ },
+ "no_enrichment_25C|calibrated": {
+  "best_candidate_class": "8-component: anionic + bile salt + glycoside + polysorbate nonionic + steroidal glycoside + zwitterionic",
+  "best_fresh_p_relaxed": 0.029411764705882353,
+  "best_fresh_p_strict": 0.0,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.029411764705882353,
+  "n_candidates_reevaluated": 11,
+  "median_candidate_fresh_p_relaxed": 0.0196078431372549,
+  "fresh_lysis_mean": 0.7134254114609528,
+  "fresh_keep_mean": 0.38147224176454786
+ },
+ "no_enrichment_nu1_25C|prior": {
+  "best_candidate_class": "single: octylphenol nonionic",
+  "best_fresh_p_relaxed": 0.0,
+  "best_fresh_p_strict": 0.0,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.0,
+  "n_candidates_reevaluated": 6,
+  "median_candidate_fresh_p_relaxed": 0.0,
+  "fresh_lysis_mean": 0.024593627664624144,
+  "fresh_keep_mean": 0.9754063723353759
+ },
+ "no_enrichment_nu1_25C|calibrated": {
+  "best_candidate_class": "single: octylphenol nonionic",
+  "best_fresh_p_relaxed": 0.0,
+  "best_fresh_p_strict": 0.0,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 0.0,
+  "n_candidates_reevaluated": 6,
+  "median_candidate_fresh_p_relaxed": 0.0,
+  "fresh_lysis_mean": 0.03317315391503331,
+  "fresh_keep_mean": 0.9668268460849666
+ },
+ "capsid_only_25C|prior": {
+  "best_candidate_class": "single: steroidal glycoside",
+  "best_fresh_p_relaxed": 1.0,
+  "best_fresh_p_strict": 1.0,
+  "best_single_class": "single: steroidal glycoside",
+  "best_single_fresh_p_relaxed": 1.0,
+  "n_candidates_reevaluated": 11,
+  "median_candidate_fresh_p_relaxed": 0.9966666666666667,
+  "fresh_lysis_mean": 1.0,
+  "fresh_keep_mean": 0.9999728523404952
+ },
+ "capsid_only_25C|calibrated": {
+  "best_candidate_class": "3-component: octylphenol nonionic + polysorbate nonionic + steroidal glycoside",
+  "best_fresh_p_relaxed": 1.0,
+  "best_fresh_p_strict": 1.0,
+  "best_single_class": "single: octylphenol nonionic",
+  "best_single_fresh_p_relaxed": 1.0,
+  "n_candidates_reevaluated": 10,
+  "median_candidate_fresh_p_relaxed": 1.0,
+  "fresh_lysis_mean": 1.0,
+  "fresh_keep_mean": 0.9999995007223473
+ }
+}

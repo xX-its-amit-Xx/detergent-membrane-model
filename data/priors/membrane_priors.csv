@@ -1,0 +1,14 @@
+name,lo,hi,dist,unit,meaning,origin
+a_chol,2.0,6.0,uniform,ln-units per mole fraction,how strongly cholesterol raises detergent resistance (ordering),PRIOR-estimate
+a_sm,2.0,8.0,uniform,ln-units per mole fraction,how strongly sphingomyelin raises detergent resistance,PRIOR-estimate
+T_ord,15,35,uniform,C,temperature at which half of the ordering-based resistance has melted,PRIOR-estimate
+T_width,3,8,uniform,K,width of that melting,PRIOR-estimate
+s_min,0.2,0.4,uniform,fraction,ordering-based resistance that persists well above T_ord,PRIOR-estimate
+nu_env,0.8,2.0,loguniform,ratio to host,extra stiffness of an envelope from its protein lattice relative to the host membrane's cortex,PRIOR-estimate
+s50,0.3,0.8,uniform,fraction of saturation,fraction of bilayer saturation at which leakage is half maximal,PRIOR-estimate
+tau,0.06,0.15,uniform,fraction,width of the leakage transition,PRIOR-estimate
+gamma,0.5,1.5,uniform,exponent,how strongly resistance scales the saturation/solubilisation ratios,PRIOR-estimate
+L_host_mM,0.5,10.0,loguniform,mM lipid-equivalent,host lipid plus other detergent-binding sinks in the lysate,PRIOR-estimate
+phi_cap,0.3,3.0,loguniform,ratio,capsid robustness (multiplies the monomer concentration that unfolds it),PRIOR-estimate
+hill_cap,1.5,3.0,uniform,exponent,cooperativity of capsid unfolding by detergent monomers,PRIOR-estimate
+beta_salt_half_M,0.2,1.0,loguniform,M,salt at which ionic-nonionic synergy is halved,PRIOR-estimate

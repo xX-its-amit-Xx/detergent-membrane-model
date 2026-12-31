@@ -1,0 +1,6 @@
+membrane,x_chol,x_sm,pair_role,derivation,source,read_method
+mdck_apical,0.450,0.137,host,"cholesterol 45 mol% of all apical lipids; sphingolipids (all, incl. glycolipid) 13.7 mol% of membrane lipid (storage lipids excluded)","Gerl et al. 2012 J Cell Biol, doi:10.1083/jcb.201108175 (PMC3265945)",FULL
+influenza_virion,0.520,0.185,envelope,"sterol ~52 mol%; sphingolipids (all) 18.5 mol% of membrane lipid (storage excluded)","Gerl et al. 2012 J Cell Biol (same paper)",FULL
+mt4_cell,0.281,0.075,host,"cholesterol:phospholipid 0.39 -> x_chol = 0.39/1.39; SM+dihydroSM 10.4% of phospholipid -> x_sm = 0.104/1.39. WHOLE CELL not plasma membrane (underestimates PM cholesterol)","Brugger et al. 2006 PNAS (PMC1413831)",FULL
+hiv1_virion,0.454,0.181,envelope,"cholesterol:phospholipid 0.83 -> x_chol = 0.83/1.83; SM+dihydroSM 33.1% of phospholipid -> x_sm = 0.331/1.83","Brugger et al. 2006 PNAS (PMC1413831)",FULL
+no_enrichment,0.450,0.137,envelope,"negative control: envelope with the host composition (isolates the envelope-protein-lattice term nu_env)","constructed",construct

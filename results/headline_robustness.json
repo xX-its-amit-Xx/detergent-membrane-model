@@ -1,0 +1,52 @@
+{
+ "influenza_25C": {
+  "n_candidates": 23,
+  "selection_draws": 500,
+  "untouched_draws": 500,
+  "best_candidate_on_selection_half": 0.15,
+  "same_candidate_on_untouched_half": 0.148,
+  "median_candidate_untouched": 0.084,
+  "min_candidate_untouched": 0.002,
+  "best_mixture_untouched": 0.148,
+  "best_single_untouched": 0.126,
+  "paired_diff_mixture_minus_single": [
+   0.022,
+   -0.008,
+   0.054
+  ],
+  "note": "fractions of simulated parameter draws under author-estimated prior ranges; paired over common draws",
+  "sensitivity_range_best_of_candidates": [
+   0.02,
+   0.296
+  ],
+  "sensitivity_range_fixed_candidate": [
+   0.0,
+   0.296
+  ]
+ },
+ "hiv_vs_wholecell_25C": {
+  "n_candidates": 22,
+  "selection_draws": 500,
+  "untouched_draws": 500,
+  "best_candidate_on_selection_half": 0.4,
+  "same_candidate_on_untouched_half": 0.392,
+  "median_candidate_untouched": 0.31499999999999995,
+  "min_candidate_untouched": 0.002,
+  "best_mixture_untouched": 0.388,
+  "best_single_untouched": 0.392,
+  "paired_diff_mixture_minus_single": [
+   -0.004,
+   -0.040049999999999995,
+   0.032
+  ],
+  "note": "fractions of simulated parameter draws under author-estimated prior ranges; paired over common draws",
+  "sensitivity_range_best_of_candidates": [
+   0.202,
+   0.626
+  ],
+  "sensitivity_range_fixed_candidate": [
+   0.186,
+   0.604
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+detergent,conc_mM,observed_inactivated,frac_draws_correct_prior,frac_draws_correct_calibrated
+sds,17.36,True,1.0,1.0
+triton,8.23,True,0.87,1.0
+np40,8.79,True,0.886,1.0
+tween20,4.46,False,0.487,0.997

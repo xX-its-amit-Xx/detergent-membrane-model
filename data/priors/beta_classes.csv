@@ -1,0 +1,22 @@
+class_a,class_b,beta_lo,beta_hi,origin
+nonionic,nonionic,-1.0,0.5,PRIOR-estimate
+nonionic,zwitterionic,-1.5,0.5,PRIOR-estimate
+nonionic,anionic,-5.0,-1.5,"PRIOR-estimate; SDS/Triton -2.2 inside range (second-hand quote, Gonzalez-Nunez 2026, read FULL)"
+nonionic,anionic bile salt,-5.0,-1.0,"PRIOR-estimate; widened to include Tween20/deoxycholate beta -3.86 (quoted second-hand, Gonzalez-Nunez 2026, read FULL)"
+nonionic,nonionic glycoside,-1.0,0.5,PRIOR-estimate
+nonionic,nonionic steroidal glycoside,-1.0,0.5,PRIOR-estimate
+zwitterionic,zwitterionic,-0.5,0.5,PRIOR-estimate
+zwitterionic,anionic,-3.0,-0.5,PRIOR-estimate
+zwitterionic,anionic bile salt,-1.5,0.5,PRIOR-estimate
+zwitterionic,nonionic glycoside,-1.0,0.5,PRIOR-estimate
+zwitterionic,nonionic steroidal glycoside,-1.0,0.5,PRIOR-estimate
+anionic,anionic,-0.5,0.5,PRIOR-estimate
+anionic,anionic bile salt,-1.5,0.0,PRIOR-estimate
+anionic,nonionic glycoside,-3.0,-0.5,PRIOR-estimate
+anionic,nonionic steroidal glycoside,-3.0,-0.5,PRIOR-estimate
+anionic bile salt,anionic bile salt,-0.5,0.5,PRIOR-estimate
+anionic bile salt,nonionic glycoside,-1.5,0.0,PRIOR-estimate
+anionic bile salt,nonionic steroidal glycoside,-1.5,0.0,PRIOR-estimate
+nonionic glycoside,nonionic glycoside,-0.5,0.5,PRIOR-estimate
+nonionic glycoside,nonionic steroidal glycoside,-1.0,0.5,PRIOR-estimate
+nonionic steroidal glycoside,nonionic steroidal glycoside,-0.5,0.5,PRIOR-estimate

@@ -1,0 +1,17 @@
+id,detergent,matrix,observed,calibrated_median_cap7,calibrated_median_cap12,pred_at_cap7,observed_ge_5.5_treated_as_lower_bound
+WELCH_T4_01,tween20,tissue culture fluid,0.0,0.01,0.01,False,False
+WELCH_T4_02,tween20,tissue culture fluid,0.0,0.37,0.37,False,False
+WELCH_T4_03,triton,tissue culture fluid,4.9,7.0,12.0,True,False
+WELCH_T4_04,triton,tissue culture fluid,5.9,7.0,12.0,True,True
+WELCH_T4_05,triton,tissue culture fluid,6.2,7.0,12.0,True,True
+WELCH_T4_06,triton,tissue culture fluid,6.1,7.0,12.0,True,True
+WELCH_T4_07,triton,human serum,1.3,0.37,0.37,False,False
+WELCH_T4_08,triton,human serum,1.5,0.37,0.37,False,False
+WELCH_T4_09,triton,human serum,2.0,0.37,0.37,False,False
+WELCH_T4_10,triton,pooled swab material,6.1,7.0,12.0,True,True
+WELCH_T4_11,sds,tissue culture fluid,5.7,7.0,12.0,True,True
+WELCH_T4_12,sds,tissue culture fluid,6.5,7.0,12.0,True,True
+WELCH_T4_13,sds,pooled swab material,5.7,7.0,12.0,True,True
+WELCH_T4_14,np40,tissue culture fluid,6.5,7.0,12.0,True,True
+WELCH_T4_15,np40,tissue culture fluid,6.5,7.0,12.0,True,True
+WELCH_T4_16,np40,pooled swab material,6.1,7.0,12.0,True,True
